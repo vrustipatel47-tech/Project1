@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #fff0f5;
+}
+
+header{
+    background-color: #ff69b4;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav{
+    background-color: #ff1493;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+.container{
+    padding: 20px;
+    text-align: center;
+}
+
+.product img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+button:hover{
+    background-color: #ff69b4;
+}
+
+.shop-btn{
+    display: inline-block;
+    margin-top:20px ;
+    padding: 12px 20px;
+    background-color: #ff1493;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.shop-btn:hover{
+    background-color: #ff69b4;
+    transform: scale(1.05);
+}
+
+footer{
+    background-color: #ff1493;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.hero{
+    background-image:url(https://www.freepik.com/free-photo/flat-lay-frame-with-make-up-products-flowers_5590457.htm#fromView=keyword&page=1&position=2&uuid=b0e6ff4b-e04b-4218-b17a-ddb0b77f96a9&query=Beauty+products+background);
+    background-size: cover;
+    background-position: center;
+    color:black;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.categories{
+    padding: 40px;
+    text-align: center;
+}
+
+.categories-box{
+    display: inline-block;
+    background-color: white;
+    padding: 20px 30px;
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgb(0,0,0,0.1);
+    font-size: 18px;
+    transition: 0,3s;
+}
+
+.categories-box:hover{
+    background: #ff69b4;
+    color: white;
+    transform: scale(1.1);
+}
+
+.why{
+    background: #ffe4ec;
+    padding: 40px;
+    text-align: center;
+}
+
+.product img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
